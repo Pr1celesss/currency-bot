@@ -1,0 +1,5 @@
+[
+  {"currency": "USD", "buy": 39.45, "sell": 39.60},
+  {"currency": "EUR", "buy": 42.10, "sell": 42.25},
+  {"currency": "USDT", "buy": 39.50, "sell": 39.70}
+]
